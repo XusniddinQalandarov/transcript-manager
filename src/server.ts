@@ -5,6 +5,7 @@ import addTranscriptServerRoutes from './transcriptServer';
 import * as db from './transcriptManager';
 
 // create the server, call it app
+// CI workflow configured - tests and linting will run automatically
 const app = Express();
 
 // the port to listen on
